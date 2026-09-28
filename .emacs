@@ -21,7 +21,7 @@
 
 ;; Keyboard Basic Shortcuts
 (global-set-key (kbd "C-z") 'undo)
-(global-set-key (kbd "C-d") 'duplicate-line)
+(global-set-key (kbd "C-,") 'duplicate-line)
 (global-set-key (kbd "C-v") 'yank)
 (global-set-key (kbd "C-/") 'comment-line)
 (global-set-key (kbd "C-º") 'comment-line)
